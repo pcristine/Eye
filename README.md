@@ -77,20 +77,8 @@ ffmpeg -framerate 30 -i frames_XXXX/%05d.png -c:v libx264 -pix_fmt yuv420p -crf 
 2. Each world has a **portal**: the pupil, the spark, the galaxy core, the event horizon. The camera zooms exponentially into it while the next world is rendered *inside* the portal. When the portal fills the screen, the worlds swap, and that is the infinite zoom.
 3. Brightness picks a glyph whose ink coverage matches it, and colour tints it. Glyphs are composed with numpy and pygame blits, plus a cheap bloom pass.
 
-## 📄 License
 
-MIT. Use it, remix it, post it. A credit or a link back is appreciated 🙏
 
----
-
-### 🇮🇷 فارسی
-
-یه زوم بی‌نهایت با حروف ASCII که کامل با پایتون ساخته شده:
-چشم ← مردمک ← دست خدا و آدم ← جرقه ← بیگ‌بنگ ← کهکشان ← سیاه‌چاله ← دوباره چشم.
-
-**اجرا:**
-
-```bash
 pip install -r requirements.txt
 python eye_of_creation.py
 ```
